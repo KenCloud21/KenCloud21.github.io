@@ -1,0 +1,10 @@
+desktop.ini
+_tmp/
+
+# Source/reference assets kept locally. The website uses optimized cases-web images.
+cases/
+参考/
+
+# Common local clutter
+.DS_Store
+Thumbs.db
